@@ -1,6 +1,7 @@
-   dash
-   pandas
-   numpy
-   plotly
-   scikit-learn
-   groq
+dash
+pandas
+numpy
+plotly
+scikit-learn
+groq
+gunicorn
